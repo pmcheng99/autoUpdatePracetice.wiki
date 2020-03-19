@@ -84,6 +84,7 @@ autoUpdater.on('update-not-available', function (info) {
 });
 
 // 更新下載進度事件
+
 autoUpdater.on('download-progress', function (progressObj) {
   let log_message = "Download speed: " + progressObj.bytesPerSecond;
   log_message = log_message + ' - Downloaded ' + progressObj.percent + '%';
