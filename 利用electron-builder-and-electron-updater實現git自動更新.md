@@ -27,7 +27,7 @@ buile裡面的屬性，asar = false是因為裡面還包了一層express，所�
 nsis的oneClick是一鍵安裝，可以最簡化安裝手續。如果要讓使用者可以自行選擇較細部的安裝選項，則將oneClick跟perMachine都設為false
 詳細可以參考https://www.electron.build/generated/nsisoptions
 
-然後參照https://github.com/iffy/electron-updater-example裡面的main.js跟index.html，
+然後參照https://github.com/iffy/electron-updater-example 裡面的main.js跟index.html，
 在main.js記得引入autoUpdater
 `const { autoUpdater } = require("electron-updater");`
 加入autoUpdater的事件監聽器跟設定
