@@ -82,6 +82,7 @@ autoUpdater.on('update-available', function (info) {
 autoUpdater.on('update-not-available', function (info) {
   sendUpdateMessage('Update not available.')
 });
+
 // 更新下載進度事件
 autoUpdater.on('download-progress', function (progressObj) {
   let log_message = "Download speed: " + progressObj.bytesPerSecond;
