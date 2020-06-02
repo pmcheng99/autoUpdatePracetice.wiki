@@ -57,3 +57,5 @@ autoUpdater.quitAndInstall()
 
 下載並安裝這個exe檔，然後更新package.json裡面的version，再打包一次。再去release頁籤publish release一次。
 執行剛才安裝好的執行檔，應該就可以看到自動更新啟動了。
+
+如果需要調整更新檔下載完畢的windows提示訊息，要去node-modules/electron-updater/out/AppUpdater.js修改checkForUpdatesAndNotify()裡面的訊息
